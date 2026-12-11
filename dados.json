@@ -468,71 +468,71 @@
 { 
     "id": 53,
     "termo":"Champagne",
-    "categoria": "Substantivo/Bebidas", 
-    "descricao_busca": "Sinal de CHAMPAGNE em Libras.", 
-    "uso_e_significado": "sinalizar a palavra CHAMPAGNE em diálogos relacionado a bebidas.", 
+    "categoria": "Substantivo/Bebidas",
+    "descricao_busca": "Sinal de CHAMPAGNE em Libras.",
+    "uso_e_significado": "sinalizar a palavra CHAMPAGNE em diálogos relacionado a bebidas.",
     "video_url": "https://www.youtube.com/watch?v=3sU87_LFylU"
 },
 
 { 
     "id": 54,
     "termo":"Pitú",
-    "categoria": "Substantivo/Bebidas", 
-    "descricao_busca": "Sinal de PITÚ em Libras.", 
-    "uso_e_significado": "sinalizar a palavra PITÚ em diálogos relacionado a bebidas. ", 
+    "categoria": "Substantivo/Bebidas",
+    "descricao_busca": "Sinal de PITÚ em Libras.",
+    "uso_e_significado": "sinalizar a palavra PITÚ em diálogos relacionado a bebidas.",
     "video_url": "https://www.youtube.com/watch?v=nCLz-0tIZ5g"
 },
 
 { 
     "id": 55,
     "termo":"Vodka",
-    "categoria": "Substantivo/Bebidas", 
-    "descricao_busca": "Sinal de VODKA em Libras.", 
-    "uso_e_significado": "sinalizar a palavra VODKA em diálogos relacionado a bebidas. ", 
+    "categoria": "Substantivo/Bebidas",
+    "descricao_busca": "Sinal de VODKA em Libras.",
+    "uso_e_significado": "sinalizar a palavra VODKA em diálogos relacionado a bebidas.",
     "video_url": "https://www.youtube.com/watch?v=-4Y99CeKKBE"
 },
 
 { 
     "id": 56,
     "termo":"Cachaça",
-    "categoria": "Substantivo/Bebidas", 
-    "descricao_busca": "Sinal de CACHAÇA em Libras.", 
-    "uso_e_significado": "Sinalizar a palavra CACHAÇA em diálogos relacionado a bebidas. ", 
+    "categoria": "Substantivo/Bebidas",
+    "descricao_busca": "Sinal de CACHAÇA em Libras.",
+    "uso_e_significado": "Sinalizar a palavra CACHAÇA em diálogos relacionado a bebidas.",
     "video_url": "https://www.youtube.com/watch?v=b6lsDgpt_YM"
 },
 {
     "id": 57,
     "termo":"Licor",
-    "categoria": "Substantivo/Bebidas", 
-    "descricao_busca": "Sinal de LICOR em Libras.", 
-    "uso_e_significado": "Sinalizar a palavra LICOR em diálogos relacionado a bebidas. Obs.: Para região de Pernambuco não existe sinal para essa palavra, sendo necessário fazer DATILOLOGIA ", 
+    "categoria": "Substantivo/Bebidas",
+    "descricao_busca": "Sinal de LICOR em Libras.",
+    "uso_e_significado": "Sinalizar a palavra LICOR em diálogos relacionado a bebidas. Obs.: Para região de Pernambuco não existe sinal para essa palavra, sendo necessário fazer DATILOLOGIA ",
     "video_url": "https://www.youtube.com/watch?v=NsiH6rRGqzs"
 },
 
 { 
     "id": 58,
     "termo":"Vinho",
-    "categoria": "Substantivo/Bebidas", 
-    "descricao_busca": "Sinal de VINHO em Libras.", 
-    "uso_e_significado": "sinalizar a palavra VINHO em diálogos relacionado a bebidas. ", 
+    "categoria": "Substantivo/Bebidas",
+    "descricao_busca": "Sinal de VINHO em Libras.",
+    "uso_e_significado": "sinalizar a palavra VINHO em diálogos relacionado a bebidas.",
     "video_url": "https://www.youtube.com/watch?v=ihlqxFSWY4E"
 },
 
 {
     "id": 59,
     "termo":"Caipirinha",
-    "categoria": "Substantivo/Bebidas", 
-    "descricao_busca": "Sinal de CAIPIRINHA em Libras.", 
-    "uso_e_significado": "sinalizar a palavra CAIPIRINHA em diálogos relacionado a bebidas. ", 
+    "categoria": "Substantivo/Bebidas",
+    "descricao_busca": "Sinal de CAIPIRINHA em Libras.",
+    "uso_e_significado": "sinalizar a palavra CAIPIRINHA em diálogos relacionado a bebidas.",
     "video_url": "https://www.youtube.com/watch?v=hTII6DS_SXw"
 },
 
 { 
     "id": 60,
     "termo":"Caipifruta",
-    "categoria": "Substantivo/Bebidas", 
-    "descricao_busca": "Sinal de CAIPIFRUTA em Libras.", 
-    "uso_e_significado": "sinalizar a palavra CAIPIFRUTA em diálogos relacionado a bebidas. ", 
+    "categoria": "Substantivo/Bebidas",
+    "descricao_busca": "Sinal de CAIPIFRUTA em Libras.",
+    "uso_e_significado": "sinalizar a palavra CAIPIFRUTA em diálogos relacionado a bebidas.",
     "video_url": "https://www.youtube.com/watch?v=61sM53zwolQ"
 }
 ]
