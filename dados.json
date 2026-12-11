@@ -455,8 +455,7 @@
     "uso_e_significado": "sinalizar dia das Mães em libras",
     "video_url": "https://www.youtube.com/watch?v=XJwNaAoYLjI"
 },
-
-    
+   
 {
     "id": 52,
     "termo": "Dia do trabalhador",
@@ -466,8 +465,74 @@
     "video_url": "https://www.youtube.com/watch?v=Id6cfYcXFIo"
 }
 
+{ 
+    "id": 53,
+    "termo":"Champagne",
+    "categoria": "Substantivo/Bebidas", 
+    "descricao_busca": "Sinal de CHAMPAGNE em Libras.", 
+    "uso_e_significado": "sinalizar a palavra CHAMPAGNE em diálogos relacionado a bebidas.", 
+    "video_url": "https://youtu.be/3sU87_LFylU"
+},
 
+{ 
+    "id": 54,
+    "termo":"PITÚ",
+    "categoria": "Substantivo/Bebidas", 
+    "descricao_busca": "Sinal de PITÚ em Libras.", 
+    "uso_e_significado": "sinalizar a palavra PITÚ em diálogos relacionado a bebidas. ", 
+    "video_url": "https://youtu.be/nCLz-0tIZ5g"
+},
 
+{ 
+    "id": 55,
+    "termo":"Vodka",
+    "categoria": "Substantivo/Bebidas", 
+    "descricao_busca": "Sinal de VODKA em Libras.", 
+    "uso_e_significado": "sinalizar a palavra VODKA em diálogos relacionado a bebidas. ", 
+    "video_url": "https://youtu.be/-4Y99CeKKBE"
+},
 
+{ 
+    "id": 56,
+    "termo":"Cachaça",
+    "categoria": "Substantivo/Bebidas", 
+    "descricao_busca": "Sinal de CACHAÇA em Libras.", 
+    "uso_e_significado": "Sinalizar a palavra CACHAÇA em diálogos relacionado a bebidas. ", 
+    "video_url": "https://youtu.be/b6lsDgpt_YM"
+},
+{
+    "id": ,
+    "termo":"Licor",
+    "categoria": "Substantivo/Bebidas", 
+    "descricao_busca": "Sinal de LICOR em Libras.", 
+    "uso_e_significado": "Sinalizar a palavra LICOR em diálogos relacionado a bebidas. Obs.: Para região de Pernambuco não existe sinal para essa palavra, sendo necessário fazer DATILOLOGIA ", 
+    "video_url": "https://youtu.be/NsiH6rRGqzs"
+},
 
+{ 
+    "id": 57,
+    "termo":"Vinho",
+    "categoria": "Substantivo/Bebidas", 
+    "descricao_busca": "Sinal de VINHO em Libras.", 
+    "uso_e_significado": "sinalizar a palavra VINHO em diálogos relacionado a bebidas. ", 
+    "video_url": "https://youtu.be/ihlqxFSWY4E"
+},
+
+{
+    "id": 58,
+    "termo":"Caipirinha",
+    "categoria": "Substantivo/Bebidas", 
+    "descricao_busca": "Sinal de CAIPIRINHA em Libras.", 
+    "uso_e_significado": "sinalizar a palavra CAIPIRINHA em diálogos relacionado a bebidas. ", 
+    "video_url": "https://youtu.be/hTII6DS_SXw"
+},
+
+{ 
+    "id": 59,
+    "termo":"Caipifruta",
+    "categoria": "Substantivo/Bebidas", 
+    "descricao_busca": "Sinal de CAIPIFRUTA em Libras.", 
+    "uso_e_significado": "sinalizar a palavra CAIPIFRUTA em diálogos relacionado a bebidas. ", 
+    "video_url": "https://youtu.be/61sM53zwolQ"
+}
 ]
