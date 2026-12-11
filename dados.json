@@ -501,7 +501,7 @@
     "video_url": "https://www.youtube.com/watch?v=b6lsDgpt_YM"
 },
 {
-    "id": ,
+    "id": 57,
     "termo":"Licor",
     "categoria": "Substantivo/Bebidas", 
     "descricao_busca": "Sinal de LICOR em Libras.", 
@@ -510,7 +510,7 @@
 },
 
 { 
-    "id": 57,
+    "id": 58,
     "termo":"Vinho",
     "categoria": "Substantivo/Bebidas", 
     "descricao_busca": "Sinal de VINHO em Libras.", 
@@ -519,7 +519,7 @@
 },
 
 {
-    "id": 58,
+    "id": 59,
     "termo":"Caipirinha",
     "categoria": "Substantivo/Bebidas", 
     "descricao_busca": "Sinal de CAIPIRINHA em Libras.", 
@@ -528,7 +528,7 @@
 },
 
 { 
-    "id": 59,
+    "id": 60,
     "termo":"Caipifruta",
     "categoria": "Substantivo/Bebidas", 
     "descricao_busca": "Sinal de CAIPIFRUTA em Libras.", 
