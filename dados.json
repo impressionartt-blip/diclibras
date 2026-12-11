@@ -467,7 +467,7 @@
 
 {
     "id": 53,
-    "termo":"Champagne",
+    "termo": "Champagne",
     "categoria": "Substantivo/Bebidas",
     "descricao_busca": "Sinal de CHAMPAGNE em Libras.",
     "uso_e_significado": "sinalizar a palavra CHAMPAGNE em diálogos relacionado a bebidas.",
@@ -476,7 +476,7 @@
 
 {
     "id": 54,
-    "termo":"Pitú",
+    "termo": "Pitú",
     "categoria": "Substantivo/Bebidas",
     "descricao_busca": "Sinal de PITÚ em Libras.",
     "uso_e_significado": "sinalizar a palavra PITÚ em diálogos relacionado a bebidas.",
@@ -485,7 +485,7 @@
 
 {
     "id": 55,
-    "termo":"Vodka",
+    "termo": "Vodka",
     "categoria": "Substantivo/Bebidas",
     "descricao_busca": "Sinal de VODKA em Libras.",
     "uso_e_significado": "sinalizar a palavra VODKA em diálogos relacionado a bebidas.",
@@ -494,7 +494,7 @@
 
 {
     "id": 56,
-    "termo":"Cachaça",
+    "termo": "Cachaça",
     "categoria": "Substantivo/Bebidas",
     "descricao_busca": "Sinal de CACHAÇA em Libras.",
     "uso_e_significado": "Sinalizar a palavra CACHAÇA em diálogos relacionado a bebidas.",
@@ -502,7 +502,7 @@
 },
 {
     "id": 57,
-    "termo":"Licor",
+    "termo": "Licor",
     "categoria": "Substantivo/Bebidas",
     "descricao_busca": "Sinal de LICOR em Libras.",
     "uso_e_significado": "Sinalizar a palavra LICOR em diálogos relacionado a bebidas. Obs.: Para região de Pernambuco não existe sinal para essa palavra, sendo necessário fazer DATILOLOGIA ",
@@ -511,7 +511,7 @@
 
 {
     "id": 58,
-    "termo":"Vinho",
+    "termo": "Vinho",
     "categoria": "Substantivo/Bebidas",
     "descricao_busca": "Sinal de VINHO em Libras.",
     "uso_e_significado": "sinalizar a palavra VINHO em diálogos relacionado a bebidas.",
@@ -520,7 +520,7 @@
 
 {
     "id": 59,
-    "termo":"Caipirinha",
+    "termo": "Caipirinha",
     "categoria": "Substantivo/Bebidas",
     "descricao_busca": "Sinal de CAIPIRINHA em Libras.",
     "uso_e_significado": "sinalizar a palavra CAIPIRINHA em diálogos relacionado a bebidas.",
@@ -529,7 +529,7 @@
 
 {
     "id": 60,
-    "termo":"Caipifruta",
+    "termo": "Caipifruta",
     "categoria": "Substantivo/Bebidas",
     "descricao_busca": "Sinal de CAIPIFRUTA em Libras.",
     "uso_e_significado": "sinalizar a palavra CAIPIFRUTA em diálogos relacionado a bebidas.",
